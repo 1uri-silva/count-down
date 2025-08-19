@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+  <!-- Development version -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+
+  <!-- Production version -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <title>count down</title>
+</head>
+
+<body id="root">
+  <div id="content">
+    <input type="text" id="hour" class="inpTimer">
+    <span>:</span>
+    <input type="text" id="min" class="inpTimer">
+    <span>:</span>
+    <input type="text" id="sec" class="inpTimer">
+  </div>
+
+  <div id="buttons">
+    <button type="button" id="btn-play" class="btn-action">Play</button>
+    <button type="button" id="btn-clear" class="btn-action">
+      <i data-lucide="rotate-ccw" class="my-class"></i>
+    </button>
+  </div>
+
+</body>
+
+<script src="./script.js"></script>
+<script src="https://unpkg.com/lucide@latest"></script>
+<script>
+  lucide.createIcons();
+</script>
+
+</html>
